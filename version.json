@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "downloadUrl": "https://github.com/moscowv7/QotShare/releases/latest/download/QotShare.apk",
+  "changelog": "Initial release of QotShare (formerly CatShare). Ultra-lightweight (~1.85 MB) offline P2P file & APK transfer."
+}
