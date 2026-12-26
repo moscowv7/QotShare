@@ -17,6 +17,8 @@ Move photos, videos, folders, APKs, installed apps — and even `Android/data` &
 
 </div>
 
+> **Note:** This app was previously known as **CatShare** and has been renamed to **QotShare** to avoid name conflicts with other apps. Some internal components, paths, or package names may still reference `CatShare` during the transition.
+
 ---
 
 ## Table of Contents
