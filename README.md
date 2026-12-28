@@ -8,7 +8,7 @@
 
 Move photos, videos, folders, APKs, installed apps — and even `Android/data` & `Android/obb` data — directly between two Android phones over a local network. No internet. No cloud. No servers. No ads.
 
-![Version](https://img.shields.io/badge/version-1.0.0-0D9488?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.2-0D9488?style=flat-square)
 ![Platform](https://img.shields.io/badge/Android-11%2B%20(API%2030)-1E293B?style=flat-square)
 ![Pairing Engine](https://img.shields.io/badge/Pairing%20Engine-Wireless%20Debugging-2563EB?style=flat-square)
 ![Languages](https://img.shields.io/badge/languages-English%20%7C%20العربية-0D9488?style=flat-square)
@@ -46,7 +46,7 @@ Move photos, videos, folders, APKs, installed apps — and even `Android/data` &
 ## Features
 
 - **100% Offline & Direct** — Devices communicate over a local Hotspot or Wi-Fi Direct connection. Files never touch an external server.
-- **Zero Ads & Ultra-Lightweight** — ~2 MB signed APK with no tracking SDKs or bloated libraries.
+- **Zero Ads & Ultra-Lightweight** — ~600 KB signed APK with no tracking SDKs or bloated libraries.
 - **Send Anything** — Photos, videos, audio, documents, entire folders (up to 50,000 files per queue), APK files, and installed apps.
 - **App Data & OBB Transfer (Android 11+)** — Optional local **Pairing Engine** via Wireless Debugging reads and writes protected `Android/data` and `Android/obb` folders without root.
 - **Engine-Powered File Browser** — Browse protected folders and save copies to Downloads when the Pairing Engine is running.
@@ -272,6 +272,6 @@ If Developer Options aren't enabled yet, tap **Pair** and QotShare will guide yo
 
 <div align="center">
 
-**QotShare v1.0.0** · Android 11+ (API 30) · Offline Peer-to-Peer Transfer
+**QotShare v1.0.2** · Android 11+ (API 30) · Offline Peer-to-Peer Transfer
 
 </div>
