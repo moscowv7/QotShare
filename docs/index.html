@@ -775,5 +775,49 @@ window.addEventListener("pageshow", function() {
 });
 </script>
 
+
+<script id="qot-auto-release">
+(function() {
+  var API = "https://api.github.com/repos/moscowv7/QotShare/releases/latest";
+  fetch(API, { cache: "no-store" })
+    .then(function(r) { return r.ok ? r.json() : null; })
+    .then(function(data) {
+      if (!data || !data.tag_name) return;
+      var ver = data.tag_name;
+      var apk = (data.assets || []).find(function(a) {
+        return a.name && a.name.toLowerCase().endsWith(".apk");
+      });
+      var sizeText = "~600 KB";
+      if (apk && apk.size) {
+        var kb = apk.size / 1024;
+        sizeText = kb >= 1024 ? (kb / 1024).toFixed(2) + " MB" : Math.round(kb) + " KB";
+      }
+
+      // 1) تحديث عنوان الكارت (QotShare v1.0.x)
+      var cardTitle = document.querySelector(".qot-rel-title h3");
+      if (cardTitle) cardTitle.textContent = "QotShare " + ver;
+
+      // 2) تحديث سطور App Size و Release جوه الكارت
+      document.querySelectorAll(".qot-rel-item span").forEach(function(el) {
+        var t = el.textContent || "";
+        if (t.indexOf("App Size:") !== -1) el.textContent = "App Size: " + sizeText;
+        if (t.indexOf("Release:") !== -1) el.textContent = "Release: " + ver;
+      });
+
+      // 3) تحديث زرار التحميل اللي تحت
+      var dlSub = document.querySelector(".qot-dl-text span");
+      if (dlSub) dlSub.textContent = ver + " (" + sizeText + ")";
+
+      // 4) تحديث رابط التحميل المباشر لو اسم الـ APK اختلف
+      if (apk && apk.browser_download_url) {
+        document.querySelectorAll('a[href*="releases/latest/download"]').forEach(function(a) {
+          a.href = apk.browser_download_url;
+        });
+      }
+    })
+    .catch(function() { /* لو النت فصل أو API وقع، يفضل الكلام الافتراضي شغال */ });
+})();
+</script>
+
 </body>
 </html>
