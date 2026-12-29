@@ -157,10 +157,10 @@
     </nav>
 
     <div class="hero">
-      <span class="pill">🔒 PRIVACY FIRST · OFFLINE BY DESIGN</span>
+      <span class="pill">PRIVACY FIRST · OFFLINE BY DESIGN</span>
       <h1><span>Privacy</span> Policy</h1>
       <p>QotShare is built to move files directly between Android devices. This page explains what the app handles, why Android permissions are requested, and what stays on your device.</p>
-      <span class="updated">Last updated: December 29, 2026 · QotShare v1.0.2</span>
+      <span class="updated" id="qot-privacy-release">Last updated: Checking latest release...</span>
     </div>
   </div>
 </header>
@@ -268,5 +268,44 @@
 <footer>
   © 2026 OneQot · QotShare &nbsp;·&nbsp; <a href="index.html">Back to Home</a>
 </footer>
+
+<script id="qot-privacy-auto-release">
+(function() {
+  var API = "https://api.github.com/repos/moscowv7/QotShare/releases/latest";
+  var target = document.getElementById("qot-privacy-release");
+  if (!target) return;
+
+  fetch(API, { cache: "no-store" })
+    .then(function(response) {
+      return response.ok ? response.json() : null;
+    })
+    .then(function(release) {
+      if (!release || !release.tag_name) {
+        target.textContent = "Latest release information is currently unavailable.";
+        return;
+      }
+
+      var releaseDate = release.published_at || release.updated_at || release.created_at;
+      var formattedDate = "Date unavailable";
+      if (releaseDate) {
+        var date = new Date(releaseDate);
+        if (!isNaN(date.getTime())) {
+          formattedDate = new Intl.DateTimeFormat("en-US", {
+            year: "numeric",
+            month: "long",
+            day: "numeric",
+            timeZone: "UTC"
+          }).format(date);
+        }
+      }
+
+      target.textContent = "Last updated: " + formattedDate + " · QotShare " + release.tag_name;
+    })
+    .catch(function() {
+      target.textContent = "Latest release information is currently unavailable.";
+    });
+})();
+</script>
+
 </body>
 </html>
