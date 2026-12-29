@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moscowv7.github.io/QotShare/sitemap.xml
