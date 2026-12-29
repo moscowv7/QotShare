@@ -160,7 +160,7 @@
       <span class="pill">PRIVACY FIRST · OFFLINE BY DESIGN</span>
       <h1><span>Privacy</span> Policy</h1>
       <p>QotShare is built to move files directly between Android devices. This page explains what the app handles, why Android permissions are requested, and what stays on your device.</p>
-      <span class="updated" id="qot-privacy-release">Last updated: Checking latest release...</span>
+      <span class="updated">Last updated: December 29, 2026</span>
     </div>
   </div>
 </header>
@@ -223,6 +223,7 @@
     </div>
     <p>Android's <span class="code">INTERNET</span> permission is used for QotShare's local peer-to-peer sockets and loopback communication with the local Pairing Engine. It is not used to upload the files you transfer to an external QotShare file server.</p>
     <p>QotShare's transfer feature is designed to work without an internet connection. The local network name, password, QR code, or connection link shown during a receiving session is used to let the other device join or connect to that session.</p>
+    <p>The app also connects to GitHub to check for and download app updates. GitHub receives standard request data, such as your IP address, under its own privacy policy. These update-related connections are separate from local file transfers.</p>
   </section>
 
   <section class="section" id="installation">
@@ -268,44 +269,6 @@
 <footer>
   © 2026 OneQot · QotShare &nbsp;·&nbsp; <a href="index.html">Back to Home</a>
 </footer>
-
-<script id="qot-privacy-auto-release">
-(function() {
-  var API = "https://api.github.com/repos/moscowv7/QotShare/releases/latest";
-  var target = document.getElementById("qot-privacy-release");
-  if (!target) return;
-
-  fetch(API, { cache: "no-store" })
-    .then(function(response) {
-      return response.ok ? response.json() : null;
-    })
-    .then(function(release) {
-      if (!release || !release.tag_name) {
-        target.textContent = "Latest release information is currently unavailable.";
-        return;
-      }
-
-      var releaseDate = release.published_at || release.updated_at || release.created_at;
-      var formattedDate = "Date unavailable";
-      if (releaseDate) {
-        var date = new Date(releaseDate);
-        if (!isNaN(date.getTime())) {
-          formattedDate = new Intl.DateTimeFormat("en-US", {
-            year: "numeric",
-            month: "long",
-            day: "numeric",
-            timeZone: "UTC"
-          }).format(date);
-        }
-      }
-
-      target.textContent = "Last updated: " + formattedDate + " · QotShare " + release.tag_name;
-    })
-    .catch(function() {
-      target.textContent = "Latest release information is currently unavailable.";
-    });
-})();
-</script>
 
 </body>
 </html>
