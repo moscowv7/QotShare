@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.2",
-  "versionCode": 3,
+  "versionName": "1.0.3",
+  "versionCode": 4,
   "downloadUrl": "https://github.com/moscowv7/QotShare/releases/latest/download/QotShare.apk",
-  "sha256": "4023489c47516537a9fa343c786bf3a41b93fbe5f6928787d8afcab0b1e0407a",
-  "changelog": "Improvements to the notification download and translation process"
+  "sha256": "a5d5b8a14d4522a39bbaaf55da3c421ed093eff1b18b08770fa8a6aca73babff",
+  "changelog": "Notification language fixes, navigation corrections, UI improvements, and Privacy Policy access."
 }
