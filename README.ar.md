@@ -8,7 +8,7 @@
 
 انقل الصور، الفيديوهات، المجلدات، ملفات APK، التطبيقات المثبّتة — وحتى بيانات `Android/data` و `Android/obb` — مباشرة بين هاتفين أندرويد عبر شبكة محلية. بلا إنترنت. بلا سحابة. بلا خوادم. بلا إعلانات.
 
-![Version](https://img.shields.io/badge/version-1.0.2-0D9488?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.3-0D9488?style=flat-square)
 ![Platform](https://img.shields.io/badge/Android-11%2B%20(API%2030)-1E293B?style=flat-square)
 ![Pairing Engine](https://img.shields.io/badge/Pairing%20Engine-Wireless%20Debugging-2563EB?style=flat-square)
 ![Languages](https://img.shields.io/badge/languages-English%20%7C%20العربية-0D9488?style=flat-square)
@@ -272,6 +272,6 @@
 
 <div align="center">
 
-**QotShare v1.0.2** · أندرويد 11+ (API 30) · نقل ملفات وتطبيقات محلي دون إنترنت
+**QotShare v1.0.3** · أندرويد 11+ (API 30) · نقل ملفات وتطبيقات محلي دون إنترنت
 
 </div>
