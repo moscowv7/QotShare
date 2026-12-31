@@ -8,7 +8,7 @@
 
 Move photos, videos, folders, APKs, installed apps — and even `Android/data` & `Android/obb` data — directly between two Android phones over a local network. No internet. No cloud. No servers. No ads.
 
-![Version](https://img.shields.io/badge/version-1.0.2-0D9488?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.3-0D9488?style=flat-square)
 ![Platform](https://img.shields.io/badge/Android-11%2B%20(API%2030)-1E293B?style=flat-square)
 ![Pairing Engine](https://img.shields.io/badge/Pairing%20Engine-Wireless%20Debugging-2563EB?style=flat-square)
 ![Languages](https://img.shields.io/badge/languages-English%20%7C%20العربية-0D9488?style=flat-square)
@@ -272,6 +272,6 @@ If Developer Options aren't enabled yet, tap **Pair** and QotShare will guide yo
 
 <div align="center">
 
-**QotShare v1.0.2** · Android 11+ (API 30) · Offline Peer-to-Peer Transfer
+**QotShare v1.0.3** · Android 11+ (API 30) · Offline Peer-to-Peer Transfer
 
 </div>
